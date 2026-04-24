@@ -1,0 +1,24 @@
+[{
+    "name" : "Aomine",
+    "age" : 17,
+    "isEmployed" : false
+},
+
+{
+    "name" : "Levi",
+    "age" : 30,
+    "isEmployed" : true
+},
+
+{
+    "name" : "Nanami",
+    "age" : 27,
+    "isEmployed" : true
+},
+
+{
+    "name" : "Anya",
+    "age" : 5,
+    "isEmployed" : false
+}
+]

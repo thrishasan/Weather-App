@@ -1,0 +1,144 @@
+/* .slider{
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider img{
+    width: 100%;
+    display: none;
+}
+
+img.displaySlide{
+    display: block;
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+.slider button{
+     position: absolute;
+/* position is an elmt relative to it's parent = slider elmt*
+     top: 50%;
+/* these buttons will be positioned on the y-axis, in the middle *
+     transform: translateY(-50%); 
+/* we're moving thebutton up by 50% wrt to the elmt's height *
+     font-size: 2rem;
+     padding: 10px 15px;
+     background-color: hsl(0, 0%, 0%, 0.5);
+     color: white;
+     border: none;
+     cursor: pointer;
+}
+
+
+.prev{
+    left: 0;
+}
+
+.next{
+    right: 0;
+}
+
+@keyframes fade{
+    from {opacity: 0.5;}
+    to {opacity: 1;}
+} */
+
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 80%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.weatherForm{
+    margin: 20px;
+}
+
+.cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid hsl(0, 0%, 30% 0.5);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+} 
+
+button[type = "submit"]  
+/* styling all the buttons that have an attrb of type -> sumbit */
+{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color:rgb(206, 255, 206);
+    color: rgba(165, 42, 42, 0.743);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type = "submit"]:hover{
+    background-color:rgba(165, 42, 42, 0.743);
+    color:rgb(206, 255, 206) ;
+}
+
+.card{
+/* using gradient, so intesd of selecting background-color, 
+chose just background */
+    
+/* linear-gradient() = fnxn, has 3 args : angle in deg, color-1, color-2 */
+     background: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40, 100%, 75%)) ;
+     padding: 50px;
+     box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.51);
+     border-radius: px;
+     min-width: 300px;
+     display:flex ;
+     flex-direction: column;
+     align-items: center;
+}
+
+h1{
+    font-size: 3.5rem;
+    margin-top: 0px;
+    margin-bottom: 25px;
+}
+
+p{
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+.cityDisplay, .tempDisplay{
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.634) ;
+    margin-bottom: 25px;
+}
+
+.humidityDisplay{
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.descDisplay{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.weatherEmoji{
+    margin: 0%;
+    font-size: 7.5rem;
+}
+
+.errorDisplay{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.541);
+}

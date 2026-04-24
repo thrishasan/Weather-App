@@ -1,0 +1,6 @@
+{
+    "name" : "Aomine",
+    "age" : 17,
+    "isEmployed" : false,
+    "hobbies" : ["sleeping", "eating", "reading"]
+}
